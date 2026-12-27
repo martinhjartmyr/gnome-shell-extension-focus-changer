@@ -38,3 +38,7 @@ git clone https://github.com/martinhjartmyr/gnome-shell-extension-focus-changer.
 gnome-extensions enable focus-changer@heartmire
 ```
 
+## License
+
+Focus changer is licensed under the GNU General Public License, version 2 or later (SPDX: `GPL-2.0-or-later`). See [LICENSE](LICENSE) for the full license text.
+
